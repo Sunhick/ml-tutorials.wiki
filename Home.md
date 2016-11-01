@@ -12,3 +12,7 @@ Techniques:
 * **Regression:** linear regression,Ridge regression, lasso regression, quadratic curve fitting etc
 * **Clustering:** K-means, Latent Dirichlet allocation, K-medians, Gaussian Mixture models, Hidden markov models etc
 * **Dimensionality Reduction:** Principal component analysis(PCA), Linear Discriminant analysis(LDA) etc.
+
+Machine learning models can be classified based on whether they model joint probability distribution or conditional probability distribution.
+* **Generative models:** Models joint probability distribution, *P(x,y)*
+* **Discriminative models:** Models conditional probability distribution, *P(x|y)* 
