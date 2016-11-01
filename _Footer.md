@@ -1,1 +1,1 @@
-[Home](https://github.com/Sunhick/ml-tutorials) / [FastML](https://www.fastml.com/) / Maintained by Sunil.
+[Home](https://github.com/Sunhick/ml-tutorials) / [FastML](http://fastml.com) / Maintained by Sunil.
