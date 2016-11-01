@@ -4,3 +4,4 @@
 
 ## External Links
 * [FastML](http://fastml.com/)
+* [Frequentism-and-Bayesianism](http://jakevdp.github.io/blog/2014/03/11/frequentism-and-bayesianism-a-practical-intro/)
