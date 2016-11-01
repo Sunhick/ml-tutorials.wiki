@@ -1,2 +1,2 @@
 ##Concepts
-*[FastML](http://fastml.com/)
+[FastML](http://fastml.com/)
