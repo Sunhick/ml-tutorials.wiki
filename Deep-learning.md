@@ -1,3 +1,7 @@
 Welcome to Deep learning wiki!
 
-Deep learning is a branch of machine learning that attempts to capture the high level abstraction of the data by building multiple layers of processing. They are commonly used in language modeling, acoustic modeling, computer vision, medical imaging etc.
+Deep learning is a branch of machine learning that attempts to capture the high level abstraction of the data by building multiple layers of processing. They are commonly used in language modeling, acoustic modeling, computer vision, medical imaging etc. Deep neural nets(DNN) are type of artificial neural nets(ANN) with multiple hidden layers between input layer and output layer. 
+
+Neural nets can be trained using either feed-forward or back-propagation techniques. Feed forward is simplistic and easy to implement and interpret unlike back propagation where there are dedicated links from next layers that feed the error to the layers below to adjust the weights and bias.
+
+**Examples of Deep learning neural nets:  ConvNets(CNN or convolutional neural nets), Recurrent neural nets(RNN), Restricted Boltzmann nets(RBN), Autoencoders, Deep belief networks etc.**
