@@ -4,4 +4,6 @@ Deep learning is a branch of machine learning that attempts to capture the high 
 
 Neural nets can be trained using either feed-forward or back-propagation techniques. Feed forward is simplistic and easy to implement and interpret unlike back propagation where there are dedicated links from next layers that feed the error to the layers below to adjust the weights and bias.
 
-*Examples of Deep learning neural nets:  ConvNets(CNN or convolutional neural nets), Recurrent neural nets(RNN), Restricted Boltzmann nets(RBN), Autoencoders, Deep belief networks etc.*
+*Examples of Deep learning neural nets:  ConvNets(CNN or convolutional neural nets), Recurrent neural nets(RNN), Restricted Boltzmann nets(RBN), Autoencoders, Deep belief networks etc, Long short-term memory(LSTM).*
+
+[Complete list of Deep learning variants](https://en.wikipedia.org/wiki/Deep_learning)
