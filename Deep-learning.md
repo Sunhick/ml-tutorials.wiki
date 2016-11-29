@@ -15,8 +15,9 @@ Neural nets can be trained using either feed-forward or back-propagation techniq
 * Hidden layer
 * Output layer
 * Dropout layer
-* Subsampling/Pooling layer (Max pooling, spatial layer etc)
-
+* Subsampling/Pooling layer (Max pooling, Spatial pooling etc)
+* Convolutional layer
+* Recurrent layer
 
 ### External links for Deep learning
 * [Deep learning in a Nutshell: Core concepts](https://devblogs.nvidia.com/parallelforall/deep-learning-nutshell-core-concepts/)
