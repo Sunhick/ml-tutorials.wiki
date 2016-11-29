@@ -8,6 +8,16 @@ Neural nets can be trained using either feed-forward or back-propagation techniq
 
 [Complete list of Deep learning variants](https://en.wikipedia.org/wiki/Deep_learning)
 
+### Neural networks terminology
+* Neurons
+* Activation function (Sigmoid function, ReLu, Sign, tanh etc)
+* Input layer
+* Hidden layer
+* Output layer
+* Dropout layer
+* Subsampling/Pooling layer (Max pooling, spatial layer etc)
+
+
 ### External links for Deep learning
 * [Deep learning in a Nutshell: Core concepts](https://devblogs.nvidia.com/parallelforall/deep-learning-nutshell-core-concepts/)
 * [Role of Activation function in Neural networks](http://www.kdnuggets.com/2016/08/role-activation-function-neural-network.html)
