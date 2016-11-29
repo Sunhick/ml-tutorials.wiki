@@ -11,3 +11,4 @@ Neural nets can be trained using either feed-forward or back-propagation techniq
 ### External links for Deep learning
 * [Deep learning in a Nutshell: Core concepts](https://devblogs.nvidia.com/parallelforall/deep-learning-nutshell-core-concepts/)
 * [Role of Activation function in Neural networks](http://www.kdnuggets.com/2016/08/role-activation-function-neural-network.html)
+* [GoogLeNet: Deeper than deeper](http://vision.princeton.edu/courses/COS598/2015sp/slides/GoogLeNet/2014-10-17_dlrg.pdf)
