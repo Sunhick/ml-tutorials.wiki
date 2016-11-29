@@ -7,3 +7,6 @@ Neural nets can be trained using either feed-forward or back-propagation techniq
 *Examples of Deep learning neural nets:  ConvNets(CNN or convolutional neural nets), Recurrent neural nets(RNN), Restricted Boltzmann nets(RBN), Autoencoders, Deep belief networks etc, Long short-term memory(LSTM).*
 
 [Complete list of Deep learning variants](https://en.wikipedia.org/wiki/Deep_learning)
+
+### External links for Deep learning
+* [Deep learning in a Nutshell: Core concepts](https://devblogs.nvidia.com/parallelforall/deep-learning-nutshell-core-concepts/)
