@@ -1,4 +1,4 @@
-##Concepts
+## Concepts
 * [Home](https://github.com/Sunhick/ml-tutorials/wiki)
 * [Deep learning](https://github.com/Sunhick/ml-tutorials/wiki/Deep-learning)
 * [Statistical distribution](https://github.com/Sunhick/ml-tutorials/wiki/Statistical-distributions)
