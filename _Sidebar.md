@@ -1,7 +1,7 @@
 ## Concepts
 * [Home](https://github.com/Sunhick/ml-tutorials/wiki)
 * [Deep learning](https://github.com/Sunhick/ml-tutorials/wiki/Deep-learning)
-* [Bayesian Inference](https://www.youtube.com/watch?v=3OJEae7Qb_o)
+* [Bayesian Inference](https://github.com/Sunhick/ml-tutorials/wiki/Bayesian-Inference)
 * [Statistical distribution](https://github.com/Sunhick/ml-tutorials/wiki/Statistical-distributions)
 
 ## External Links
